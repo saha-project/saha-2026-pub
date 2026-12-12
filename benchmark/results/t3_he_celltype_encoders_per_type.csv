@@ -1,0 +1,81 @@
+fold,model,cell_type,f1,n_test
+A2->A3,uni2_112um,Basal epithelial,0.0023,5056
+A2->A3,uni2_112um,Club/hillock epithelial,0.3084,15719
+A2->A3,uni2_112um,Endothelial,0.029,6299
+A2->A3,uni2_112um,Fibroblast,0.3244,23614
+A2->A3,uni2_112um,Luminal epithelial,0.7123,58907
+A2->A3,uni2_112um,Mast cell,0.0004,5441
+A2->A3,uni2_112um,Myeloid,0.1062,11641
+A2->A3,uni2_112um,Plasma cell,0.0217,3530
+A2->A3,uni2_112um,Seminal vesicle/ED epithelium,0.5876,12770
+A2->A3,uni2_112um,Smooth muscle,0.4928,16267
+A2->A3,uni2_56um,Basal epithelial,0.0035,5056
+A2->A3,uni2_56um,Club/hillock epithelial,0.2951,15719
+A2->A3,uni2_56um,Endothelial,0.0522,6299
+A2->A3,uni2_56um,Fibroblast,0.3974,23614
+A2->A3,uni2_56um,Luminal epithelial,0.726,58907
+A2->A3,uni2_56um,Mast cell,0.0018,5441
+A2->A3,uni2_56um,Myeloid,0.0897,11641
+A2->A3,uni2_56um,Plasma cell,0.0418,3530
+A2->A3,uni2_56um,Seminal vesicle/ED epithelium,0.5409,12770
+A2->A3,uni2_56um,Smooth muscle,0.5243,16267
+A2->A3,conch_112um,Basal epithelial,0.0008,5056
+A2->A3,conch_112um,Club/hillock epithelial,0.2915,15719
+A2->A3,conch_112um,Endothelial,0.0533,6299
+A2->A3,conch_112um,Fibroblast,0.3428,23614
+A2->A3,conch_112um,Luminal epithelial,0.704,58907
+A2->A3,conch_112um,Mast cell,0.0004,5441
+A2->A3,conch_112um,Myeloid,0.0917,11641
+A2->A3,conch_112um,Plasma cell,0.0249,3530
+A2->A3,conch_112um,Seminal vesicle/ED epithelium,0.5562,12770
+A2->A3,conch_112um,Smooth muscle,0.4964,16267
+A2->A3,random_control,Basal epithelial,0.0,5056
+A2->A3,random_control,Club/hillock epithelial,0.0001,15719
+A2->A3,random_control,Endothelial,0.0,6299
+A2->A3,random_control,Fibroblast,0.0028,23614
+A2->A3,random_control,Luminal epithelial,0.5396,58907
+A2->A3,random_control,Mast cell,0.0,5441
+A2->A3,random_control,Myeloid,0.0,11641
+A2->A3,random_control,Plasma cell,0.0,3530
+A2->A3,random_control,Seminal vesicle/ED epithelium,0.0,12770
+A2->A3,random_control,Smooth muscle,0.0,16267
+A3->A2,uni2_112um,Basal epithelial,0.004,5775
+A3->A2,uni2_112um,Club/hillock epithelial,0.3843,13574
+A3->A2,uni2_112um,Endothelial,0.082,6040
+A3->A2,uni2_112um,Fibroblast,0.3724,17010
+A3->A2,uni2_112um,Luminal epithelial,0.6133,28580
+A3->A2,uni2_112um,Mast cell,0.0047,4822
+A3->A2,uni2_112um,Myeloid,0.0559,7783
+A3->A2,uni2_112um,Plasma cell,0.0016,3750
+A3->A2,uni2_112um,Seminal vesicle/ED epithelium,0.6458,12194
+A3->A2,uni2_112um,Smooth muscle,0.5037,13567
+A3->A2,uni2_56um,Basal epithelial,0.0007,5775
+A3->A2,uni2_56um,Club/hillock epithelial,0.3939,13574
+A3->A2,uni2_56um,Endothelial,0.0834,6040
+A3->A2,uni2_56um,Fibroblast,0.4166,17010
+A3->A2,uni2_56um,Luminal epithelial,0.651,28580
+A3->A2,uni2_56um,Mast cell,0.0012,4822
+A3->A2,uni2_56um,Myeloid,0.0829,7783
+A3->A2,uni2_56um,Plasma cell,0.0005,3750
+A3->A2,uni2_56um,Seminal vesicle/ED epithelium,0.6817,12194
+A3->A2,uni2_56um,Smooth muscle,0.5267,13567
+A3->A2,conch_112um,Basal epithelial,0.0024,5775
+A3->A2,conch_112um,Club/hillock epithelial,0.3403,13574
+A3->A2,conch_112um,Endothelial,0.0858,6040
+A3->A2,conch_112um,Fibroblast,0.3671,17010
+A3->A2,conch_112um,Luminal epithelial,0.6234,28580
+A3->A2,conch_112um,Mast cell,0.0016,4822
+A3->A2,conch_112um,Myeloid,0.0592,7783
+A3->A2,conch_112um,Plasma cell,0.0031,3750
+A3->A2,conch_112um,Seminal vesicle/ED epithelium,0.5768,12194
+A3->A2,conch_112um,Smooth muscle,0.5135,13567
+A3->A2,random_control,Basal epithelial,0.0,5775
+A3->A2,random_control,Club/hillock epithelial,0.0,13574
+A3->A2,random_control,Endothelial,0.0,6040
+A3->A2,random_control,Fibroblast,0.0,17010
+A3->A2,random_control,Luminal epithelial,0.4035,28580
+A3->A2,random_control,Mast cell,0.0,4822
+A3->A2,random_control,Myeloid,0.0,7783
+A3->A2,random_control,Plasma cell,0.0,3750
+A3->A2,random_control,Seminal vesicle/ED epithelium,0.0,12194
+A3->A2,random_control,Smooth muscle,0.0,13567

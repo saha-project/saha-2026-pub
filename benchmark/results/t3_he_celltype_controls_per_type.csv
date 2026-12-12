@@ -1,0 +1,81 @@
+fold,model,cell_type,f1,n_test
+A2->A3,own,Basal epithelial,0.051,5056
+A2->A3,own,Club/hillock epithelial,0.3362,15719
+A2->A3,own,Endothelial,0.1083,6299
+A2->A3,own,Fibroblast,0.313,23614
+A2->A3,own,Luminal epithelial,0.69,58907
+A2->A3,own,Mast cell,0.0587,5441
+A2->A3,own,Myeloid,0.173,11641
+A2->A3,own,Plasma cell,0.0859,3530
+A2->A3,own,Seminal vesicle/ED epithelium,0.4952,12770
+A2->A3,own,Smooth muscle,0.5299,16267
+A2->A3,surround,Basal epithelial,0.0551,5056
+A2->A3,surround,Club/hillock epithelial,0.2712,15719
+A2->A3,surround,Endothelial,0.0516,6299
+A2->A3,surround,Fibroblast,0.1947,23614
+A2->A3,surround,Luminal epithelial,0.604,58907
+A2->A3,surround,Mast cell,0.0623,5441
+A2->A3,surround,Myeloid,0.1703,11641
+A2->A3,surround,Plasma cell,0.0618,3530
+A2->A3,surround,Seminal vesicle/ED epithelium,0.6124,12770
+A2->A3,surround,Smooth muscle,0.3259,16267
+A2->A3,own+surround,Basal epithelial,0.0539,5056
+A2->A3,own+surround,Club/hillock epithelial,0.3868,15719
+A2->A3,own+surround,Endothelial,0.1054,6299
+A2->A3,own+surround,Fibroblast,0.3246,23614
+A2->A3,own+surround,Luminal epithelial,0.7231,58907
+A2->A3,own+surround,Mast cell,0.0568,5441
+A2->A3,own+surround,Myeloid,0.197,11641
+A2->A3,own+surround,Plasma cell,0.08,3530
+A2->A3,own+surround,Seminal vesicle/ED epithelium,0.6213,12770
+A2->A3,own+surround,Smooth muscle,0.51,16267
+A2->A3,random,Basal epithelial,0.052,5056
+A2->A3,random,Club/hillock epithelial,0.0891,15719
+A2->A3,random,Endothelial,0.0619,6299
+A2->A3,random,Fibroblast,0.0988,23614
+A2->A3,random,Luminal epithelial,0.0609,58907
+A2->A3,random,Mast cell,0.0554,5441
+A2->A3,random,Myeloid,0.0901,11641
+A2->A3,random,Plasma cell,0.0378,3530
+A2->A3,random,Seminal vesicle/ED epithelium,0.0685,12770
+A2->A3,random,Smooth muscle,0.0806,16267
+A3->A2,own,Basal epithelial,0.0719,5775
+A3->A2,own,Club/hillock epithelial,0.3713,13574
+A3->A2,own,Endothelial,0.1725,6040
+A3->A2,own,Fibroblast,0.2926,17010
+A3->A2,own,Luminal epithelial,0.5066,28580
+A3->A2,own,Mast cell,0.0678,4822
+A3->A2,own,Myeloid,0.1403,7783
+A3->A2,own,Plasma cell,0.1032,3750
+A3->A2,own,Seminal vesicle/ED epithelium,0.6703,12194
+A3->A2,own,Smooth muscle,0.517,13567
+A3->A2,surround,Basal epithelial,0.0592,5775
+A3->A2,surround,Club/hillock epithelial,0.3311,13574
+A3->A2,surround,Endothelial,0.1065,6040
+A3->A2,surround,Fibroblast,0.1799,17010
+A3->A2,surround,Luminal epithelial,0.3942,28580
+A3->A2,surround,Mast cell,0.075,4822
+A3->A2,surround,Myeloid,0.0732,7783
+A3->A2,surround,Plasma cell,0.0704,3750
+A3->A2,surround,Seminal vesicle/ED epithelium,0.712,12194
+A3->A2,surround,Smooth muscle,0.3311,13567
+A3->A2,own+surround,Basal epithelial,0.0719,5775
+A3->A2,own+surround,Club/hillock epithelial,0.3817,13574
+A3->A2,own+surround,Endothelial,0.1667,6040
+A3->A2,own+surround,Fibroblast,0.2614,17010
+A3->A2,own+surround,Luminal epithelial,0.5414,28580
+A3->A2,own+surround,Mast cell,0.0784,4822
+A3->A2,own+surround,Myeloid,0.1082,7783
+A3->A2,own+surround,Plasma cell,0.0867,3750
+A3->A2,own+surround,Seminal vesicle/ED epithelium,0.7139,12194
+A3->A2,own+surround,Smooth muscle,0.5045,13567
+A3->A2,random,Basal epithelial,0.072,5775
+A3->A2,random,Club/hillock epithelial,0.0875,13574
+A3->A2,random,Endothelial,0.0773,6040
+A3->A2,random,Fibroblast,0.0742,17010
+A3->A2,random,Luminal epithelial,0.0405,28580
+A3->A2,random,Mast cell,0.0637,4822
+A3->A2,random,Myeloid,0.0835,7783
+A3->A2,random,Plasma cell,0.0557,3750
+A3->A2,random,Seminal vesicle/ED epithelium,0.0943,12194
+A3->A2,random,Smooth muscle,0.0749,13567
