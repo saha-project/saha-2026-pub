@@ -23,9 +23,8 @@ spatstat, mclust, pheatmap, dplyr, yaml, and CellularNeighborhoods
 (`devtools::install_github("Nanostring-Biostats/CosMx-Analysis-Scratch-Space@Main", subdir = "_code/cellular-neighborhoods")`).
 
 ## Data
-Large objects (SpatialData zarr) are not in this repo. They are openly available at
-`s3://saha-public` (endpoint `https://s3.wasabisys.com`, no credentials; see
-[`saha-data-access`](https://github.com/saha-project/saha-data-access)) and move to the AWS Open Data
-Program and Zenodo at publication. Per-figure-panel **Source Data** tables accompany the manuscript.
+Large objects (SpatialData zarr) are not in this repo. They are available on request
+(see [`saha-data-access`](https://github.com/saha-project/saha-data-access)) and open for public
+download through the AWS Open Data Program and Zenodo at publication. Per-figure-panel **Source Data** tables accompany the manuscript.
 
 Fig 2 and Fig 4 live in the repos linked above.
