@@ -1,8 +1,19 @@
-# Python environment for saha-2026-pub (everything except fig5_ibd/integration, which has its own
-# environment.yml). Pinned to the lab's `saha` analysis environment (2026-10). Analyses ran over
-# 2024-2026, so earlier scripts (fig1_atlas_integration/as_run) predate some of these versions;
-# fig1d_joint_umap.py and plot_fig1d_from_coordinates.py are tested with exactly these.
-# R packages: see README "Environment".
+# Main Python environment for saha-2026-pub: the authors' `saha` conda environment (versions read from
+# `conda list -n saha`, 2026-11). Runs the figure assembly, tables, benchmark (except H&E embedding) and most analyses.
+#
+# Other environments used by specific scripts (named in their job scripts):
+#   cosmx-spatial  fig2_platform/shared_gene_hist, fig6_ibd/spatial_replicability/00_extract*,
+#                  supplementary/s2_qc, tables/candidate_labels (scanpy, anndata, squidpy); versions pinned at release
+#   spatialdata    fig3_rna_protein/maxfuse_metrics, fig5_isotype/isotype/cluster (spatialdata, spatialdata-io,
+#                  anndata, scanpy); versions pinned at release
+#   trident        benchmark/scripts/03c_embed.py (torch, timm, huggingface_hub; UNI2-h and CONCH weights are gated,
+#                  obtain them from their authors); versions pinned at release
+#   cellpose3      benchmark/nuclear_baseline/B1_nuclei.py (cellpose 3); versions pinned at release
+#   (scvi-tools)   fig6_ibd/ibd/integration_3way/seeds (an scvi-tools environment; versions pinned at release);
+#                  fig6_ibd/v1_upstream/integration has its own environment.yml
+# R (v1 preprint atlas integration and IBD exports): Seurat v5, InSituType, InSituCor, spatstat, mclust, pheatmap,
+# dplyr, yaml, CellularNeighborhoods
+# (devtools::install_github("Nanostring-Biostats/CosMx-Analysis-Scratch-Space@Main", subdir = "_code/cellular-neighborhoods")).
 name: saha-2026-pub
 channels:
   - conda-forge
@@ -15,15 +26,28 @@ dependencies:
   - matplotlib=3.10.8
   - seaborn=0.13.2
   - scikit-learn=1.8.0
+  - scikit-image=0.26.0
   - statsmodels=0.14.6
   - h5py=3.15.1
   - pyarrow=23.0.0
+  - zarr=3.1.5
   - shapely=2.1.2
+  - geopandas=1.1.2
+  - pillow=12.1.0
+  - openpyxl=3.1.5
+  - pymupdf=1.27.1   # figure_assembly (read from the authors' base env; not in `saha`)
   - scanpy=1.11.5
   - anndata=0.12.7
   - squidpy=1.7.0
+  - spatialdata=0.6.1
+  - spatialdata-io=0.5.1
+  - scvi-tools=1.4.1
+  - umap-learn=0.5.11
+  - leidenalg=0.11.0
+  - python-igraph=1.0.0
   - pip
   - pip:
       - harmonypy==0.2.0
       - matplotlib-scalebar==0.9.0
       - liana==1.7.1
+      - maxfuse==0.0.2

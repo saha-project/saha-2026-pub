@@ -1,0 +1,17 @@
+fold,baseline,detection_class,markers,median_pearson,median_spearman,median_pseudobulk
+A2->A3,celltype_mean,<10%,56,0.277,0.266,0.939
+A2->A3,celltype_mean,>=10%,6,0.505,0.488,0.988
+A2->A3,matched_gene,<10%,56,0.018,0.016,0.493
+A2->A3,matched_gene,>=10%,6,0.178,0.179,0.846
+A2->A3,ridge_hvg2000,<10%,56,0.384,0.35,0.941
+A2->A3,ridge_hvg2000,>=10%,6,0.632,0.655,0.988
+A2->A3,ridge_pca50,<10%,56,0.364,0.349,0.927
+A2->A3,ridge_pca50,>=10%,6,0.621,0.647,0.985
+A3->A2,celltype_mean,<10%,56,0.301,0.274,0.939
+A3->A2,celltype_mean,>=10%,6,0.485,0.456,0.988
+A3->A2,matched_gene,<10%,56,0.015,0.01,0.353
+A3->A2,matched_gene,>=10%,6,0.144,0.146,0.782
+A3->A2,ridge_hvg2000,<10%,56,0.395,0.354,0.95
+A3->A2,ridge_hvg2000,>=10%,6,0.624,0.645,0.986
+A3->A2,ridge_pca50,<10%,56,0.393,0.366,0.939
+A3->A2,ridge_pca50,>=10%,6,0.611,0.634,0.976

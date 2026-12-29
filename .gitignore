@@ -19,7 +19,7 @@ outputs/
 figures/
 results/
 
-# source-data tables (ship as Nature Source Data, not in git)
+# source-data tables (ship as journal source data, not in git)
 source_data/
 
 # python / notebook cruft
@@ -35,3 +35,7 @@ env/
 .idea/
 *.swp
 .env
+
+# benchmark cell table + splits + baseline results (~18 MB) ship with the code so the fixed splits are citable; embeddings stay out (gated models)
+!benchmark/cells.parquet
+!benchmark/results/

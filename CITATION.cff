@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the SAHA resource article."
+title: "saha-2026-pub: analysis code for the SAHA resource manuscript"
+type: software
+authors:
+  - name: "SAHA Consortium"
+repository-code: "https://github.com/saha-project/saha-2026-pub"
+url: "https://saha-project.org"
+license: MIT

@@ -1,0 +1,7 @@
+fold,model,median_pearson,median_core
+A2->A3,knn30,0.036,0.742
+A2->A3,ridge_1k,0.099,0.826
+A2->A3,ridge_pc50,0.105,0.823
+A3->A2,knn30,0.038,0.741
+A3->A2,ridge_1k,0.103,0.799
+A3->A2,ridge_pc50,0.11,0.79

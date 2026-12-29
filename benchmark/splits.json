@@ -1,0 +1,14 @@
+{
+  "unit": "slide (patient-disjoint)",
+  "folds": {
+    "A2->A3": {
+      "train_slide": "A2",
+      "test_slide": "A3"
+    },
+    "A3->A2": {
+      "train_slide": "A3",
+      "test_slide": "A2"
+    }
+  },
+  "notes": "Unresolved cells (ref_type == Unresolved) excluded from cell-type metrics, kept for expression tasks."
+}

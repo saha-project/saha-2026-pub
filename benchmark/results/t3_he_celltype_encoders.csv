@@ -1,0 +1,11 @@
+fold,model,macro_f1,balanced_acc,n_test
+A2->A3,majority_class,0.054,0.1,159244
+A2->A3,uni2_112um,0.2585,0.2748,159244
+A2->A3,uni2_56um,0.2673,0.2858,159244
+A2->A3,conch_112um,0.2562,0.2714,159244
+A2->A3,random_control,0.0542,0.0999,159244
+A3->A2,majority_class,0.0403,0.1,113095
+A3->A2,uni2_112um,0.2668,0.2856,113095
+A3->A2,uni2_56um,0.2839,0.311,113095
+A3->A2,conch_112um,0.2573,0.2819,113095
+A3->A2,random_control,0.0403,0.1,113095
